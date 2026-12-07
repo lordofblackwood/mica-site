@@ -1,7 +1,7 @@
 const root = self.registration.scope;
 const cachePrefix = 'micaos-shell:' + root + ':';
-const cacheName = cachePrefix + '2';
-const files = ['index.html', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
+const cacheName = cachePrefix + '3';
+const files = ['index.html', 'manifest.webmanifest', 'icon.svg', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'weekly-amrap.html', 'weekly-amrap.js'];
 const urls = files.map(file => new URL(file, root).href);
 const [home] = urls;
 

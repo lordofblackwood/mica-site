@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10141d">
+  <link rel="icon" href="icon.svg">
+  <title>Weekly AMRAP · MicaOS</title>
+  <style>
+    :root { color-scheme: dark; font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:#10141d; color:#edf1f8; }
+    * { box-sizing:border-box; }
+    body { max-width:46rem; margin:auto; padding:2rem 1rem 4rem; }
+    a, summary { color:#ace3d6; }
+    h1 { margin:1.4rem 0 .3rem; font-size:clamp(2.2rem,6vw,3.6rem); letter-spacing:-.05em; }
+    h2 { font-size:1.3rem; margin:0; overflow-wrap:anywhere; }
+    p, label, footer, li { color:#c3ccda; line-height:1.5; }
+    section, #setup { background:#19212c; border:1px solid #3e4e5e; border-radius:.75rem; margin-top:1rem; padding:1rem; }
+    summary { cursor:pointer; padding:.4rem 0; }
+    form { display:flex; align-items:end; flex-wrap:wrap; gap:.75rem; margin-top:.8rem; }
+    label { flex:1 1 7rem; }
+    .name { flex-basis:100%; }
+    input, select, button { font:inherit; min-height:2.75rem; border-radius:.4rem; padding:.55rem .7rem; }
+    input,select { display:block; width:100%; margin-top:.25rem; background:#101720; border:1px solid #63758b; color:#edf1f8; }
+    button { border:0; background:#ace3d6; color:#132723; cursor:pointer; font-weight:650; }
+    :focus-visible { outline:3px solid #a9c5ff; outline-offset:2px; }
+    .weight { font-size:1.6rem; font-weight:700; margin:.5rem 0; color:#edf1f8; }
+    .history { margin-top:1rem; }
+    ul { padding-left:1.4rem; }
+    footer { margin-top:1.5rem; font-size:.85rem; }
+    #status { color:#ace3d6; }
+  </style>
+</head>
+<body>
+  <a href="./index.html">← MicaOS</a>
+  <h1>Weekly AMRAP</h1>
+  <p>Log one set per exercise each week. Get 12 or more clean reps to increase the weight next week.</p>
+  <main>
+    <div id="lifts"></div>
+    <details id="setup" open>
+      <summary>Add an exercise</summary>
+      <form id="add">
+        <label class="name">Exercise name<input name="lift" required maxlength="80" placeholder="e.g. Dumbbell row"></label>
+        <label>Starting weight<input name="weight" type="number" inputmode="decimal" min="0" max="10000" step=".01" required></label>
+        <label>Increase by<input name="increment" type="number" inputmode="decimal" min=".01" max="10000" step=".01" required></label>
+        <label>Unit<select name="unit"><option>lb</option><option>kg</option></select></label>
+        <button>Add exercise</button>
+      </form>
+    </details>
+    <p id="status" role="status"></p>
+  </main>
+  <footer>Saved on this device. A new training week starts Monday.</footer>
+  <script type="module" src="./weekly-amrap.js"></script>
+</body>
+</html>
