@@ -4,6 +4,21 @@ const setup = document.querySelector('#setup');
 const add = document.querySelector('#add');
 const status = document.querySelector('#status');
 
+const program = [
+  {id: 'sbd-squat', name: 'Squat', start: 27500, aliases: ['squat', 'back squat', 'barbell squat']},
+  {id: 'sbd-bench', name: 'Bench press', start: 13500, aliases: ['bench', 'bench press', 'barbell bench press']},
+  {id: 'sbd-deadlift', name: 'Deadlift', start: 27500, aliases: ['deadlift', 'conventional deadlift', 'barbell deadlift']}
+];
+
+// Weights are stored in hundredths. A 45 lb bar gains 90 lb per pair
+// of full plates, with a pair of 25s between full-plate milestones.
+function nextPlateWeight(weight) {
+  if (weight < 13500) return 13500;
+  const fullPlateWeight = 13500 + Math.floor((weight - 13500) / 9000) * 9000;
+  const halfStep = fullPlateWeight + 5000;
+  return weight < halfStep ? halfStep : fullPlateWeight + 9000;
+}
+
 function dateKey(date) {
   const pad = value => String(value).padStart(2, '0');
   return [date.getFullYear(), pad(date.getMonth() + 1), pad(date.getDate())].join('-');
@@ -17,11 +32,21 @@ function weekOf(date) {
 
 function nextLoad(lift, set) {
   if (!set) return lift.start;
-  return set.weight + (set.reps >= 12 ? lift.increment : 0);
+  if (set.reps < 12) return set.weight;
+  return lift.progression === 'plates' ? nextPlateWeight(set.weight) : set.weight + lift.increment;
 }
 
 function read() {
-  return JSON.parse(localStorage.getItem(key) ?? '[]');
+  const others = JSON.parse(localStorage.getItem(key) ?? '[]');
+  const mainLifts = program.map(preset => {
+    let index = others.findIndex(lift => lift.id === preset.id);
+    if (index < 0) {
+      index = others.findIndex(lift => lift.unit === 'lb' && preset.aliases.includes(lift.name.trim().toLowerCase()));
+    }
+    const saved = index < 0 ? {sets: []} : others.splice(index, 1)[0];
+    return {...saved, id: preset.id, name: preset.name, unit: 'lb', start: preset.start, progression: 'plates'};
+  });
+  return mainLifts.concat(others);
 }
 
 function node(tag, text, className) {
@@ -46,6 +71,9 @@ function render() {
       card.append(node('p', 'Logged ' + current.reps + ' reps this week. Next week: ' + load(nextLoad(lift, current)) + '.'));
     } else if (last) {
       card.append(node('p', 'Last set: ' + load(last.weight) + ' × ' + last.reps + ' on ' + last.date + '.'));
+    }
+    if (!current && lift.progression === 'plates') {
+      card.append(node('p', '12+ reps moves you to ' + load(nextPlateWeight(weight)) + ' next week.'));
     }
     const form = node('form', '');
     form.dataset.id = lift.id;
