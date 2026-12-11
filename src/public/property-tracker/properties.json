@@ -1,0 +1,1762 @@
+{
+  "imported": "2026-12-11",
+  "properties": [
+    {
+      "id": "hopedale-167-s-main",
+      "address": "167 S Main St, Hopedale, MA",
+      "state": "MA",
+      "mls": "73601837",
+      "price": 274900,
+      "acres": 2,
+      "type": "House",
+      "url": "https://laerrealty.rewsllc.com/ma-real-estate/hopedale/167-s-main-st-mls-73601837",
+      "description": "Wooded two-acre fixer, 1,044 sqft; likely cash or rehab financing.",
+      "score": 9,
+      "listed": "2026-11-17",
+      "sqft": 1044,
+      "status": "Active",
+      "classification": "Unresolved legal or zoning concerns",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Obtain zoning confirmation, recorded access, approved wastewater records and building envelope; confirm drive time.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 55 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "sources": [
+        "https://www.coldwellbankerhomes.com/ma/hopedale/167-s-main-st/pid_74746102/",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Hopedale%2C%2BMA"
+      ],
+      "discovered": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 274900
+        }
+      ],
+      "drive": 55
+    },
+    {
+      "id": "southbridge-0-alpine",
+      "address": "0 Alpine Drive, Southbridge, MA",
+      "state": "MA",
+      "mls": "73472721",
+      "price": 65000,
+      "acres": 1.76,
+      "type": "Land",
+      "url": "https://www.redfin.com/MA/Southbridge/0-Alpine-Dr-01550/home/172323641",
+      "description": "Mostly cleared and sloped; seller claims 608 ft frontage, R1 and septic design not yet complete. Less suitable for woods.",
+      "score": 3,
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Obtain zoning confirmation, recorded access, approved wastewater records and building envelope; confirm drive time.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 69 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "sources": [
+        "https://www.redfin.com/MA/Southbridge/0-Alpine-Dr-01550/home/172323641",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Southbridge%2C%2BMA"
+      ],
+      "discovered": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 65000
+        }
+      ],
+      "drive": 69
+    },
+    {
+      "id": "westminster-0-potato",
+      "address": "0 Potato Hill Road, Westminster, MA",
+      "state": "MA",
+      "mls": "73586380",
+      "price": 88000,
+      "acres": 3.5,
+      "type": "Land",
+      "url": "https://www.realtor.com/realestateandhomes-detail/Potato-Hill-Rd_Westminster_MA_01473_M94530-75647",
+      "description": "Wooded 3.5-acre ANR lot with gentle slope; $88,000 listing confirmed.",
+      "score": 8,
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Obtain zoning confirmation, recorded access, approved wastewater records and building envelope; confirm drive time.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 67 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "sources": [
+        "https://www.tylerlecao.com/property/0-potato-hill-road-westminster-73586380",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Westminster%2C%2BMA"
+      ],
+      "discovered": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 88000
+        }
+      ],
+      "drive": 67
+    },
+    {
+      "id": "charlton-lot9-gould",
+      "address": "Lot 9 Gould Road, Charlton, MA",
+      "state": "MA",
+      "mls": "73489546",
+      "price": 125000,
+      "acres": 2.75,
+      "type": "Land",
+      "url": "https://silverkeyhomes.com/listing/mlspin/73489546/Charlton/Lot-9-Gould-Road/",
+      "description": "Seller claims approved ANR lot, 255 ft public frontage, 2.6 acres upland, soil testing and delineated wetlands; stream.",
+      "score": 8,
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Obtain zoning confirmation, recorded access, approved wastewater records and building envelope; confirm drive time.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 61 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "sources": [
+        "https://silverkeyhomes.com/listing/mlspin/73489546/Charlton/Lot-9-Gould-Road/",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Charlton%2C%2BMA"
+      ],
+      "discovered": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 125000
+        }
+      ],
+      "drive": 61
+    },
+    {
+      "id": "east-brookfield-lot1-oakland",
+      "address": "Lot 1 Oakland Drive, East Brookfield, MA",
+      "state": "MA",
+      "mls": "73543310",
+      "price": 99900,
+      "acres": 10,
+      "type": "Land",
+      "url": "https://www.longrealtyinc.com/property-search/detail/102/73543310/lot-1-oakland-drive-east-brookfield-ma-01515/",
+      "description": "Wooded 10 acres, advertised four-bedroom septic design; private road and public maintenance claims need title review.",
+      "score": 9,
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Obtain zoning confirmation, recorded access, approved wastewater records and building envelope; confirm drive time.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 80 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "sources": [
+        "https://www.longrealtyinc.com/property-search/detail/102/73543310/lot-1-oakland-drive-east-brookfield-ma-01515/",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/East%2BBrookfield%2C%2BMA"
+      ],
+      "history": [
+        {
+          "date": "2026-09-15",
+          "price": 109900
+        },
+        {
+          "date": "2026-09-16",
+          "price": 99900
+        },
+        {
+          "date": "2026-11-30",
+          "price": 99900
+        }
+      ],
+      "discovered": "2026-11-30",
+      "drive": 80
+    },
+    {
+      "id": "new-braintree-170-davis",
+      "address": "170 Davis Road, New Braintree, MA",
+      "state": "MA",
+      "mls": "73582392",
+      "price": 120000,
+      "acres": 3.47,
+      "type": "Land",
+      "url": "https://www.redfin.com/MA/New-Braintree/170-Davis-Rd-01531/home/205677107",
+      "description": "Seller claims inspected well, permitted driveway, 250 ft frontage, survey, perc test and septic plans. Rural wooded setting.",
+      "score": 9,
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Obtain zoning confirmation, recorded access, approved wastewater records and building envelope; confirm drive time.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 97 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "sources": [
+        "https://www.redfin.com/MA/New-Braintree/170-Davis-Rd-01531/home/205677107",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/New%2BBraintree%2C%2BMA"
+      ],
+      "history": [
+        {
+          "date": "2026-10-13",
+          "price": 125000
+        },
+        {
+          "date": "2026-11-16",
+          "price": 120000
+        },
+        {
+          "date": "2026-11-30",
+          "price": 120000
+        }
+      ],
+      "discovered": "2026-11-30",
+      "drive": 97
+    },
+    {
+      "id": "new-braintree-lot2-davis",
+      "address": "Lot 2 Davis Road, New Braintree, MA",
+      "state": "MA",
+      "mls": "73582393",
+      "price": 70000,
+      "acres": 3.31,
+      "type": "Land",
+      "url": "https://www.realtor.com/realestateandhomes-detail/2-Davis-Rd_New-Braintree_MA_01531_M36729-36777",
+      "description": "Wooded public dirt dead-end road; seller claims survey and perc test available.",
+      "score": 8,
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Obtain zoning confirmation, recorded access, approved wastewater records and building envelope; confirm drive time.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 97 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "sources": [
+        "https://www.realtor.com/realestateandhomes-detail/2-Davis-Rd_New-Braintree_MA_01531_M36729-36777",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/New%2BBraintree%2C%2BMA"
+      ],
+      "discovered": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 70000
+        }
+      ],
+      "drive": 97
+    },
+    {
+      "id": "amherst-5-mont-vernon",
+      "address": "5 Mont Vernon Road, Amherst, NH",
+      "state": "NH",
+      "mls": "P5119041",
+      "price": 329000,
+      "acres": 2,
+      "type": "House",
+      "url": "https://www.chaddion.com/listing/P5119041/5-mont-vernon-road-amherst-nh-03031/",
+      "description": "Dome house with serious water damage; seller claims well, septic, power, driveway and 356 ft frontage; as-is renovation or teardown.",
+      "score": 6,
+      "listed": "2026-11-29",
+      "sqft": 2153,
+      "status": "Active",
+      "classification": "Unresolved legal or zoning concerns",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Obtain zoning confirmation, recorded access, approved wastewater records and building envelope; confirm drive time.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 67 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "sources": [
+        "https://www.todayrealestate.com/homes-for-sale-details/5-MONT-VERNON-ROAD-AMHERST-NH-03031/5119041/23/",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Amherst%2C%2BNH"
+      ],
+      "discovered": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 329000
+        }
+      ],
+      "drive": 67
+    },
+    {
+      "id": "ossipee-5-john",
+      "address": "5 John Terrace, Ossipee, NH",
+      "state": "NH",
+      "mls": "5116405",
+      "price": 59995,
+      "acres": 0.96,
+      "type": "Land",
+      "url": "https://www.coldwellbanker.com/nh/ossipee/5-john-ter/lid-P00800000HJgiBlrVKQetK6EU2wbTyVPZbdmmtMB",
+      "description": "Seller claims approved septic design; shed negotiable. Travel range not verified.",
+      "score": 4,
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Obtain zoning confirmation, recorded access, approved wastewater records and building envelope; confirm drive time.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 112 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "sources": [
+        "https://www.coldwellbanker.com/nh/ossipee/5-john-ter/lid-P00800000HJgiBlrVKQetK6EU2wbTyVPZbdmmtMB",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Ossipee%2C%2BNH"
+      ],
+      "discovered": "2026-11-30",
+      "history": [
+        {
+          "date": "2026-11-30",
+          "price": 59995
+        }
+      ],
+      "drive": 112
+    },
+    {
+      "id": "washington-m10-l41-taylor",
+      "address": "M10 L41 Taylor Circle, Washington, NH",
+      "state": "NH",
+      "mls": "5108471",
+      "price": 60000,
+      "acres": 1.22,
+      "type": "Land",
+      "url": "https://owlsnestrealestate.com/listing/washington-nh/m10-l41-taylor-circle-5108471",
+      "description": "Seller claims approved septic design, building permit, association lake access and private road. $720 annual HOA; travel range not verified.",
+      "score": 6,
+      "listed": "2026-09-06",
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Obtain zoning confirmation, recorded access, approved wastewater records and building envelope; confirm drive time.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 114 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "sources": [
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Washington%2C%2BNH"
+      ],
+      "water": true,
+      "history": [
+        {
+          "date": "2026-09-06",
+          "price": 74900
+        },
+        {
+          "date": "2026-10-08",
+          "price": 67500
+        },
+        {
+          "date": "2026-10-23",
+          "price": 62500
+        },
+        {
+          "date": "2026-11-30",
+          "price": 62500
+        },
+        {
+          "date": "2026-12-01",
+          "price": 60000
+        }
+      ],
+      "discovered": "2026-11-30",
+      "drive": 114
+    },
+    {
+      "id": "orange-377-tully",
+      "address": "377 Tully Road, Orange, MA",
+      "state": "MA",
+      "mls": "73586995",
+      "price": 324900,
+      "acres": 11.35,
+      "sqft": 908,
+      "type": "House",
+      "status": "Pending",
+      "classification": "Existing year-round residence",
+      "verification": "Seller claims",
+      "score": 10,
+      "garage": true,
+      "drive": 90,
+      "driveBasis": "Travelmath Boston–Orange town-level typical drive 90 minutes; parcel-specific drive unverified.",
+      "listed": "2026-10-06",
+      "checked": "2026-12-01",
+      "url": "https://www.coldwellbankerhomes.com/ma/orange/377-tully-rd/pid_74119181/",
+      "description": "User-liked benchmark: 11.35 acres, ranch, heated garage/workshop and Tully Brook frontage. Coldwell Banker now reports contingent; excluded from active view.",
+      "questions": "Confirm waterfall location and access, floodplain/wetlands, usable acreage, septic condition and workshop permits; establish exact drive time.",
+      "sources": [
+        "https://www.coldwellbankerhomes.com/ma/orange/377-tully-rd/pid_74119181/",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Orange%2C%2BMA"
+      ],
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 324900
+        }
+      ]
+    },
+    {
+      "id": "paxton-0-suomi",
+      "address": "0 Suomi Street, Paxton, MA",
+      "state": "MA",
+      "mls": "73581259",
+      "price": 120000,
+      "acres": 6.69,
+      "type": "Land",
+      "url": "https://www.compass.com/homedetails/0-Suomi-St-Paxton-MA-01612/1ZTWKO_pid/",
+      "description": "Existing workshop garage with 100A electric, gravel driveway, 270 ft split frontage; 2006 perc. Previous $175k.",
+      "score": 9,
+      "garage": true,
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 76 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 120000
+        }
+      ],
+      "sources": [
+        "https://www.andreaforhome.com/property/0-suomi-st-paxton-73581259",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Paxton%2C%2BMA"
+      ],
+      "drive": 76
+    },
+    {
+      "id": "fitchburg-ashburnham",
+      "address": "0 Ashburnham Hill Road, Fitchburg, MA",
+      "state": "MA",
+      "mls": "73547347",
+      "price": 75000,
+      "acres": 1.7,
+      "type": "Land",
+      "url": "https://www.zillow.com/homedetails/0-Ashburnham-Hill-Rd-Fitchburg-MA-01420/2076208789_zpid/",
+      "description": "Claimed four-bedroom septic design; wetlands/easements, 229 ft frontage. Previous $87k.",
+      "score": 7,
+      "garage": false,
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 68 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 75000
+        }
+      ],
+      "sources": [
+        "https://www.smarthubboston.com/property/0-ashburnham-hill-rd-fitchburg-73547347",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Fitchburg%2C%2BMA"
+      ],
+      "drive": 68
+    },
+    {
+      "id": "becket-87-stony",
+      "address": "87 Stony Brook Lane, Becket, MA",
+      "state": "MA",
+      "mls": "250054",
+      "price": 69900,
+      "acres": 2.02,
+      "type": "Land",
+      "url": "https://www.iberkshires.com/realestate/new/listing/73451/87-Stony-Brook-Lane-Rd-Becket.html",
+      "description": "Older listing sources report active; no recent status confirmation found in this audit. Hidden pending recheck.",
+      "score": 4,
+      "garage": false,
+      "status": "Unknown",
+      "classification": "Unresolved legal or zoning concerns",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Not yet verified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 69900
+        }
+      ]
+    },
+    {
+      "id": "stafford-lake-463",
+      "address": "Lot 46.3 Lake Shore Boulevard, Stafford, CT",
+      "state": "CT",
+      "mls": "24198308",
+      "price": 29000,
+      "acres": 0.49,
+      "type": "Land",
+      "url": "https://www.coldwellbanker.com/ct/stafford/0-lake-shore-boulevard--lot-463/lid-P00800000HFWnvd19MKCs8KP1UVHM5xa3X9SN0IV",
+      "description": "Seller claims recorded variance for 24x36 home and sewer permit. Narrow lot; lake views possible.",
+      "score": 6,
+      "garage": false,
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Travelmath reverse-direction town-to-Boston proxy: 80 minutes, 77 road miles. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 29000
+        }
+      ],
+      "sources": [
+        "https://www.regencyhomesct.com/property/24198308",
+        "https://www.travelmath.com/driving-time/from/Stafford%2C%2BCT/to/Boston%2C%2BMA"
+      ],
+      "drive": 80
+    },
+    {
+      "id": "charlton-oak-ridge-7",
+      "address": "Lot 7 Oak Ridge Drive, Charlton, MA",
+      "state": "MA",
+      "mls": "73596233",
+      "price": 40000,
+      "acres": 0.39,
+      "type": "Land",
+      "url": "https://www.boston.com/listings/268-l-456-73596233/buy/01507/",
+      "description": "Waterfront recreation only; advertised unbuildable and seller refuses approval contingencies.",
+      "score": 1,
+      "garage": false,
+      "status": "Rejected",
+      "classification": "Unsuitable or rejected",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Not yet verified",
+      "water": true,
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 40000
+        }
+      ]
+    },
+    {
+      "id": "worcester-22-huron",
+      "address": "22 Huron Avenue, Worcester, MA",
+      "state": "MA",
+      "mls": "73551653",
+      "price": 69000,
+      "acres": 0.45,
+      "type": "Land",
+      "url": "https://www.compass.com/homedetails/22-Huron-Ave-Worcester-MA-01605/1YHOC2_pid/",
+      "description": "Previously rejected suburban setting and unresolved road/variance.",
+      "score": 1,
+      "garage": false,
+      "status": "Rejected",
+      "classification": "Unsuitable or rejected",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Not yet verified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 69000
+        }
+      ]
+    },
+    {
+      "id": "west-brookfield-59-lakeview",
+      "address": "59 Lake View Avenue, West Brookfield, MA",
+      "state": "MA",
+      "mls": "73582053",
+      "price": 165000,
+      "acres": 0.09,
+      "type": "House",
+      "url": "https://www.coldwellbankerhomes.com/ma/west-brookfield/59-lake-view-ave/pid_73905498/",
+      "description": "Affordable bungalow near private lake beach; tiny lot limits projects.",
+      "score": 3,
+      "garage": false,
+      "status": "Rejected",
+      "sqft": 798,
+      "classification": "Unsuitable or rejected",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Not yet verified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 165000
+        }
+      ]
+    },
+    {
+      "id": "warwick-891-wendell",
+      "address": "891 Wendell Road, Warwick, MA",
+      "state": "MA",
+      "mls": "73539062",
+      "price": 169900,
+      "acres": 1.44,
+      "type": "House",
+      "url": "https://www.realtor.com/realestateandhomes-detail/891-Wendell-Rd_Warwick_MA_01378_M42723-94773",
+      "description": "User reports inactive; older indexed listings still show $169,900, but current availability cannot be confirmed. Hidden from active inventory until positively reverified.",
+      "score": 6,
+      "garage": true,
+      "status": "Unknown",
+      "sqft": 881,
+      "classification": "Existing year-round residence",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Not yet verified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 169900
+        }
+      ]
+    },
+    {
+      "id": "carver-9-pine",
+      "address": "9 Pine Way, Carver, MA",
+      "state": "MA",
+      "mls": "73593325",
+      "price": 165000,
+      "acres": 0.1,
+      "type": "House",
+      "url": "https://www.amandaallenrealestate.com/property/9-pine-way-carver-73593325",
+      "description": "Owned land mobile home, separate bill of sale; tiny lot, under contract.",
+      "score": 2,
+      "garage": false,
+      "status": "Pending",
+      "sqft": 536,
+      "classification": "Existing year-round residence",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Not yet verified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 165000
+        }
+      ]
+    },
+    {
+      "id": "franklin-460-prospect",
+      "address": "460 Prospect Street, Franklin, NH",
+      "state": "NH",
+      "mls": "5112235",
+      "price": 149900,
+      "acres": 2.01,
+      "type": "House",
+      "url": "https://homesofnhrealty.com/nh-real-estate/franklin/460-prospect-street-mls-5112235",
+      "description": "1830 rustic fixer with two acres; structural and travel concerns.",
+      "score": 6,
+      "garage": false,
+      "status": "Pending",
+      "sqft": 528,
+      "classification": "Existing year-round residence",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Not yet verified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 149900
+        }
+      ]
+    },
+    {
+      "id": "new-ipswich-132-ashby",
+      "address": "132 Ashby Road, New Ipswich, NH",
+      "state": "NH",
+      "mls": "5114395",
+      "price": 150000,
+      "acres": 0.37,
+      "type": "House",
+      "url": "https://www.redfin.com/NH/New-Ipswich/132-Ashby-Rd-03071/home/88126006",
+      "description": "Wooded manufactured home on owned land; shared well/private septic; pending.",
+      "score": 4,
+      "garage": false,
+      "status": "Pending",
+      "sqft": 857,
+      "classification": "Existing year-round residence",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Not yet verified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 150000
+        }
+      ]
+    },
+    {
+      "id": "stoughton-00-greenwood",
+      "address": "00 Greenwood Avenue, Stoughton, MA",
+      "state": "MA",
+      "mls": "73577330",
+      "price": 29900,
+      "acres": 0.154,
+      "type": "Land",
+      "url": "https://www.redfin.com/MA/Stoughton/0-Greenwood-Ave-02072/home/187045706",
+      "description": "Estate sale, court approval needed, no permitted-use claims; cramped lot.",
+      "score": 2,
+      "garage": false,
+      "status": "Rejected",
+      "classification": "Unsuitable or rejected",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Not yet verified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 29900
+        }
+      ]
+    },
+    {
+      "id": "clinton-224-grove",
+      "address": "224 Grove Street, Clinton, MA",
+      "state": "MA",
+      "mls": "73551711",
+      "price": 40000,
+      "acres": 0.29,
+      "type": "Land",
+      "url": "https://www.redfin.com/MA/Clinton/224-Grove-St-01510/home/39543122",
+      "description": "Sloped reservoir-view parcel with utilities claimed at street; verify setbacks and usable envelope.",
+      "score": 5,
+      "garage": false,
+      "status": "Active",
+      "classification": "Unresolved legal or zoning concerns",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 55 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 40000
+        }
+      ],
+      "sources": [
+        "https://exitrealty.com/listing/DrdLkPUKX7UB0es6qeCcx/224-grove-st-clinton-ma-01510",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Clinton%2C%2BMA"
+      ],
+      "drive": 55
+    },
+    {
+      "id": "lancaster-0-parker",
+      "address": "0 Parker Road, Lancaster, MA",
+      "state": "MA",
+      "mls": "73446586",
+      "price": 13999,
+      "acres": 1,
+      "type": "Land",
+      "url": "https://www.redfin.com/MA/Lancaster/0-Parker-Rd-01523/home/185385204",
+      "description": "Advertised nonbuildable, gardening only and no trailers according to broker; town rule itself not independently verified.",
+      "score": 3,
+      "garage": false,
+      "status": "Rejected",
+      "classification": "Unsuitable or rejected",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Not yet verified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 14900
+        },
+        {
+          "date": "2026-12-01",
+          "price": 13999
+        }
+      ]
+    },
+    {
+      "id": "brockton-26-alger",
+      "address": "26 Alger Street, Brockton, MA",
+      "state": "MA",
+      "mls": "73337826",
+      "price": 60000,
+      "acres": 5.19,
+      "type": "Land",
+      "url": "https://www.realtor.com/realestateandhomes-detail/26-Alger-St_Brockton_MA_02302_M43133-30232",
+      "description": "Recreational land near East Bridgewater; residential rights unproven.",
+      "score": 5,
+      "garage": false,
+      "status": "Active",
+      "classification": "Unresolved legal or zoning concerns",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 36 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 60000
+        }
+      ],
+      "sources": [
+        "https://www.realtor.com/realestateandhomes-detail/26-Alger-St_Brockton_MA_02302_M43133-30232",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Brockton%2C%2BMA"
+      ],
+      "drive": 36
+    },
+    {
+      "id": "haverhill-0-amesbury",
+      "address": "0 Amesbury Road, Haverhill, MA",
+      "state": "MA",
+      "mls": "73601455",
+      "price": 29900,
+      "acres": 5.87,
+      "type": "Land",
+      "url": "https://www.redfin.com/MA/Haverhill/0-Amesbury-Rd-01830/home/183922181",
+      "description": "Woodland held in trust, advertised strictly non-development.",
+      "score": 2,
+      "garage": false,
+      "status": "Rejected",
+      "classification": "Unsuitable or rejected",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Not yet verified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 29900
+        }
+      ]
+    },
+    {
+      "id": "taunton-0-kimberly",
+      "address": "0 Kimberly Road, Taunton, MA",
+      "state": "MA",
+      "mls": "73190292",
+      "price": 65000,
+      "acres": 7,
+      "type": "Land",
+      "url": "https://stivalettaproperties.com/listing/mlspin/73190292/Taunton/0-Kimberly-Rd/",
+      "description": "Wooded acreage; insufficient claimed frontage, advertised undevelopable, no perc info.",
+      "score": 3,
+      "garage": false,
+      "status": "Active",
+      "classification": "Unresolved legal or zoning concerns",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 45 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 65000
+        }
+      ],
+      "sources": [
+        "https://csluxurygroup.com/listing/mlspin/73190292/Taunton/Kimberly-Rd/",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Taunton%2C%2BMA"
+      ],
+      "drive": 45
+    },
+    {
+      "id": "norton-0-brook",
+      "address": "0 Brook Parkway, Norton, MA",
+      "state": "MA",
+      "mls": "73500216",
+      "price": 55000,
+      "acres": 1.42,
+      "type": "Land",
+      "url": "https://www.redfin.com/MA/Norton/0-Brook-PKWY-02766/home/187053300",
+      "description": "Near reservoir and I-495; no permits or documents supplied.",
+      "score": 6,
+      "garage": false,
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 45 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 55000
+        }
+      ],
+      "sources": [
+        "https://www.streamlineregroup.com/property-search/detail/102/73500216/0-brook-parkway-norton-ma-02766/",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Norton%2C%2BMA"
+      ],
+      "drive": 45
+    },
+    {
+      "id": "charlton-12-flint",
+      "address": "12 Flint Road, Charlton, MA",
+      "state": "MA",
+      "mls": "73579717",
+      "price": 274900,
+      "acres": 1.35,
+      "type": "House",
+      "url": "https://deirdre-hecht.remax.com/property/3-73579717-12-flint-rd-charlton-MA-01507",
+      "description": "Ranch with large attached garage and oversized shop; listing price reduced.",
+      "score": 9,
+      "garage": true,
+      "status": "Active",
+      "sqft": 1634,
+      "classification": "Existing year-round residence",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 61 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 274900
+        }
+      ],
+      "sources": [
+        "https://deirdre-hecht.remax.com/property/3-73579717-12-flint-rd-charlton-MA-01507",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Charlton%2C%2BMA"
+      ],
+      "drive": 61
+    },
+    {
+      "id": "pittsfield-166-clough",
+      "address": "166 Clough Road, Pittsfield, NH",
+      "state": "NH",
+      "mls": "P5118716",
+      "price": 229900,
+      "acres": 3.2,
+      "type": "House",
+      "url": "https://www.raveis.com/prop/P5118716/166-clough-road-pittsfield-nh-03263",
+      "description": "Private acreage, manufactured home with walkout foundation, detached two-car garage; verify travel and replacement rights.",
+      "score": 8,
+      "garage": true,
+      "status": "Active",
+      "sqft": 924,
+      "classification": "Existing year-round residence",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 87 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 229900
+        }
+      ],
+      "sources": [
+        "https://www.coldwellbankerhomes.com/nh/pittsfield/166-clough-rd/pid_74872249/",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Pittsfield%2C%2BNH"
+      ],
+      "drive": 87
+    },
+    {
+      "id": "derry-43-east",
+      "address": "43 East Derry Road, Derry, NH",
+      "state": "NH",
+      "mls": "5116444",
+      "price": 314000,
+      "acres": 0.98,
+      "type": "House",
+      "url": "https://www.redfin.com/NH/Derry/43-E-Derry-Rd-03038/home/88321225",
+      "description": "Older home with garage; scenic lot near Beaver Lake, stretch price.",
+      "score": 7,
+      "garage": true,
+      "status": "Active",
+      "sqft": 1681,
+      "classification": "Existing year-round residence",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 46 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 314000
+        }
+      ],
+      "sources": [
+        "https://primemls.com/properties/NH/Derry/03038/10181/43-e-derry-road-derry-nh-03038/832379437",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Derry%2C%2BNH"
+      ],
+      "drive": 46
+    },
+    {
+      "id": "north-berwick-133-little",
+      "address": "133 Little River Road, North Berwick, ME",
+      "state": "ME",
+      "mls": "1688727",
+      "price": 375000,
+      "acres": 3.4,
+      "type": "House",
+      "url": "https://sundayriverliving.com/idx/mls-1688727-133_little_river_road_north_berwick_me_03906",
+      "description": "Riverfront acreage, two-car garage, exceptional stretch-price candidate.",
+      "score": 9,
+      "garage": true,
+      "status": "Active",
+      "sqft": 1935,
+      "classification": "Existing year-round residence",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm current listing status, deed/access, zoning and wastewater, wetlands, route-specific travel time; no parcel rights independently verified.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 90 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "water": true,
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 375000
+        }
+      ],
+      "sources": [
+        "https://www.portsiderealestategroup.com/property/133-little-river-road-north-berwick-me-03906/112470905/",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/North%2BBerwick%2C%2BME"
+      ],
+      "drive": 90
+    },
+    {
+      "id": "charlton-8-1-ramshorn",
+      "address": "Lot 8-1 Ramshorn Road, Charlton, MA",
+      "state": "MA",
+      "mls": "73604694",
+      "price": 115000,
+      "acres": 3.3,
+      "url": "https://www.raveis.com/prop/73604694/lot-8-1-ramshorn-rd-charlton-ma-01507",
+      "description": "Wooded rolling lot between ponds, claimed perc testing completed.",
+      "score": 8,
+      "type": "Land",
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 61 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "questions": "Confirm recorded access, approved wastewater, residential zoning, building envelope and route-specific travel time.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 115000
+        }
+      ],
+      "sources": [
+        "https://www.realtor.com/realestateandhomes-detail/Ramshorn-Rd-Lot-8-1_Charlton_MA_01507_M98823-75931",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Charlton%2C%2BMA"
+      ],
+      "drive": 61
+    },
+    {
+      "id": "charlton-lot2-daniels",
+      "address": "Lot 2 Daniels Road, Charlton, MA",
+      "state": "MA",
+      "mls": "73571107",
+      "price": 125000,
+      "acres": 5.9,
+      "url": "https://www.commonwealthstandard.com/property/lot-2-daniels-road-charlton-73571107",
+      "description": "Wooded rolling acreage, claimed approved three-bedroom septic; $25,000 reduction from $150,000.",
+      "score": 9,
+      "type": "Land",
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 61 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "questions": "Confirm recorded access, approved wastewater, residential zoning, building envelope and route-specific travel time.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 125000
+        }
+      ],
+      "sources": [
+        "https://www.verani.com/ma-real-estate/charlton/lot-2-daniels-road-mls-73571107",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Charlton%2C%2BMA"
+      ],
+      "drive": 61
+    },
+    {
+      "id": "new-braintree-lot3-west",
+      "address": "Lot 3 West Road, New Braintree, MA",
+      "state": "MA",
+      "mls": "73480397",
+      "price": 48000,
+      "acres": 4.88,
+      "url": "https://www.boston.com/listings/268-l-22787-73480397/buy/01531/",
+      "description": "Rural acreage with wetlands; home feasibility uncertain.",
+      "score": 6,
+      "type": "Land",
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 97 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "questions": "Confirm recorded access, approved wastewater, residential zoning, building envelope and route-specific travel time.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 48000
+        }
+      ],
+      "sources": [
+        "https://www.realtor.com/realestateandhomes-detail/West-Rd-Lot-3_New-Braintree_MA_01535_M93947-55869",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/New%2BBraintree%2C%2BMA"
+      ],
+      "drive": 97
+    },
+    {
+      "id": "east-brookfield-0-n-brookfield",
+      "address": "0 North Brookfield Road, East Brookfield, MA",
+      "state": "MA",
+      "mls": "73580008",
+      "price": 75000,
+      "acres": 0.57,
+      "url": "https://www.realtor.com/realestateandhomes-detail/N-Brookfield-Rd_East-Brookfield_MA_01515_M96008-56176",
+      "description": "Small wooded corner lot; privacy and envelope need review.",
+      "score": 5,
+      "type": "Land",
+      "status": "Active",
+      "classification": "Unresolved legal or zoning concerns",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 80 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "questions": "Confirm recorded access, approved wastewater, residential zoning, building envelope and route-specific travel time.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 75000
+        }
+      ],
+      "sources": [
+        "https://www.andreaforhome.com/property/0-n-brookfield-rd-east-brookfield-73580008",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/East%2BBrookfield%2C%2BMA"
+      ],
+      "drive": 80
+    },
+    {
+      "id": "east-brookfield-327-e-main",
+      "address": "327 East Main Street, East Brookfield, MA",
+      "state": "MA",
+      "mls": "73582827",
+      "price": 74900,
+      "acres": 0.43,
+      "url": "https://castlesunlimited.com/listing/73582827/327-e-main-street-east-brookfield-ma-01515/",
+      "description": "Existing teardown and reported grandfathered lot; actual access from Pleasant Street.",
+      "score": 4,
+      "type": "Land",
+      "status": "Active",
+      "classification": "Unresolved legal or zoning concerns",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 80 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "questions": "Confirm recorded access, approved wastewater, residential zoning, building envelope and route-specific travel time.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 74900
+        }
+      ],
+      "sources": [
+        "https://www.tylerlecao.com/property/327-e-main-st-east-brookfield-73582827",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/East%2BBrookfield%2C%2BMA"
+      ],
+      "drive": 80
+    },
+    {
+      "id": "newfield-5-6b-libby",
+      "address": "Lot 5-6 B Libby Road, Newfield, ME",
+      "state": "ME",
+      "mls": "1687154",
+      "price": 90000,
+      "acres": 1.84,
+      "url": "https://www.discovermainehomes.com/homedetails/me/newfield/memaine-5746eb2e671faf6aa43eadea58c4ec6f-memaine2/lot-5-6-b-libby-road-newfield-me-04095",
+      "description": "Wooded York County lot, stone walls, survey and septic design reported.",
+      "score": 8,
+      "type": "Land",
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "driveBasis": "Rome2Rio Boston-to-town driving route: 141 minutes, 101.7 road miles. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "questions": "Confirm recorded access, approved wastewater, residential zoning, building envelope and route-specific travel time.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 90000
+        }
+      ],
+      "sources": [
+        "https://www.dunhamrealty.com/property/lot-5-6-b-libby-road-newfield-me-04095/111750442/",
+        "https://www.rome2rio.com/s/Boston/Newfield-ME-USA"
+      ],
+      "drive": 141
+    },
+    {
+      "id": "woodstock-route169",
+      "address": "TBD Route 169, Woodstock, CT",
+      "state": "CT",
+      "mls": "24205232",
+      "price": 115000,
+      "acres": 1.97,
+      "url": "https://www.landsearch.com/properties/169-route-woodstock-ct-06281/5544400",
+      "description": "Mostly open/sloping, claimed approved lot and three-bedroom septic design.",
+      "score": 6,
+      "type": "Land",
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 86 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "questions": "Confirm recorded access, approved wastewater, residential zoning, building envelope and route-specific travel time.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 115000
+        }
+      ],
+      "sources": [
+        "https://www.ezhomesearch.com/propertydetails/us/ct/woodstock/169-route-06281/24205232/",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Woodstock%2C%2BCT"
+      ],
+      "drive": 86
+    },
+    {
+      "id": "burrillville-wallum",
+      "address": "0 Wallum Lake Road, Burrillville, RI",
+      "state": "RI",
+      "mls": "1402901",
+      "price": 60000,
+      "acres": 6.26,
+      "url": "https://www.coldwellbanker.com/ri/burrillville/0-wallum-lake-road/lid-P00800000H4R2bUBNVQqzML83CplAlcSQ7E0Uz6Y",
+      "description": "Wooded privacy one mile from Wallum Lake; site plan and nearby power; well/septic needed.",
+      "score": 8,
+      "type": "Land",
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "driveBasis": "Rome2Rio Boston-to-town driving route: 83 minutes, 49.4 road miles. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "questions": "Confirm recorded access, approved wastewater, residential zoning, building envelope and route-specific travel time.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 60000
+        }
+      ],
+      "sources": [
+        "https://www.allpointshomes.com/listing/1402901/0-wallum-lake-road-burrillville-ri-02859/",
+        "https://www.rome2rio.com/s/Boston/Burrillville"
+      ],
+      "drive": 83
+    },
+    {
+      "id": "douglas-68-hemlock",
+      "address": "68 Hemlock Street, Douglas, MA",
+      "mls": "73602195",
+      "price": 25000,
+      "acres": 2.66,
+      "url": "https://www.redfin.com/MA/Douglas/68-Hemlock-St-01516/home/69070148",
+      "description": "Wooded raw recreational parcel; wetlands, public frontage, power at street; building rights unproven.",
+      "score": 5,
+      "state": "MA",
+      "type": "Land",
+      "status": "Active",
+      "classification": "Unresolved legal or zoning concerns",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm deed access, residential rights, wastewater, wetlands and usable envelope; route-specific time unknown.",
+      "driveBasis": "Travelmath reverse-direction town-to-Boston proxy: 71 minutes, 57 road miles. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 25000
+        }
+      ],
+      "sources": [
+        "https://www.commonwealthstandard.com/property/68-hemlock-douglas-73602195",
+        "https://www.travelmath.com/driving-time/from/Douglas%2C%2BMA/to/Boston%2C%2BMA"
+      ],
+      "drive": 71
+    },
+    {
+      "id": "douglas-147-monroe",
+      "address": "147 Monroe, Douglas, MA",
+      "mls": "73597088",
+      "price": 39999,
+      "acres": 6.6,
+      "url": "https://www.winslowhomesllc.com/listings/147-monroe-douglas-ma-01516-73597088",
+      "description": "Two wooded sections separated by road, stream and trail; advertised recreation, residential rights unknown.",
+      "score": 5,
+      "state": "MA",
+      "type": "Land",
+      "status": "Active",
+      "classification": "Unresolved legal or zoning concerns",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm deed access, residential rights, wastewater, wetlands and usable envelope; route-specific time unknown.",
+      "driveBasis": "Travelmath reverse-direction town-to-Boston proxy: 71 minutes, 57 road miles. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 39999
+        }
+      ],
+      "sources": [
+        "https://www.winslowhomesllc.com/listings/147-monroe-douglas-ma-01516-73597088",
+        "https://www.travelmath.com/driving-time/from/Douglas%2C%2BMA/to/Boston%2C%2BMA"
+      ],
+      "drive": 71
+    },
+    {
+      "id": "royalston-stockwell",
+      "address": "0 Stockwell Road, Royalston, MA",
+      "mls": "73533091",
+      "price": 60000,
+      "acres": 17,
+      "url": "https://www.coldwellbankerhomes.com/ma/royalston/0-stockwell-rd/pid_71884269/",
+      "description": "Explicitly nonbuildable recreational acreage; camp legality and access unresolved.",
+      "score": 3,
+      "state": "MA",
+      "type": "Land",
+      "status": "Rejected",
+      "classification": "Unsuitable or rejected",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm deed access, residential rights, wastewater, wetlands and usable envelope; route-specific time unknown.",
+      "driveBasis": "Unverified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 60000
+        }
+      ]
+    },
+    {
+      "id": "norton-kensington",
+      "address": "0 Kensington Road, Norton, MA",
+      "mls": "73538707",
+      "price": 125000,
+      "acres": 17.1,
+      "url": "https://www.redfin.com/MA/Norton/0-Kensington-Rd-02766/home/195267506",
+      "description": "Wooded landlocked parcel, deeded right of way not guaranteed.",
+      "score": 2,
+      "state": "MA",
+      "type": "Land",
+      "status": "Rejected",
+      "classification": "Unsuitable or rejected",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm deed access, residential rights, wastewater, wetlands and usable envelope; route-specific time unknown.",
+      "driveBasis": "Unverified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 125000
+        }
+      ]
+    },
+    {
+      "id": "hopedale-25-bens",
+      "address": "25 Bens Way, Hopedale, MA",
+      "mls": "73508051",
+      "price": 99900,
+      "acres": 2.01,
+      "url": "https://www.realtor.com/realestateandhomes-detail/25-Bens-Way_Hopedale_MA_01747_M97261-96097",
+      "description": "Landlocked, legal access and zoning not established.",
+      "score": 2,
+      "state": "MA",
+      "type": "Land",
+      "status": "Rejected",
+      "classification": "Unsuitable or rejected",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm deed access, residential rights, wastewater, wetlands and usable envelope; route-specific time unknown.",
+      "driveBasis": "Unverified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 99900
+        }
+      ]
+    },
+    {
+      "id": "sturbridge-146a-cedar",
+      "address": "146-A Cedar Street, Sturbridge, MA",
+      "mls": "73565568",
+      "price": 99000,
+      "acres": 2.89,
+      "url": "https://www.realtor.com/realestateandhomes-detail/146A-Cedar-St_Sturbridge_MA_01566_M99185-16596",
+      "description": "Seller claims ANR lot, engineering and site plans; public water and sewer at street, screened homesite.",
+      "score": 9,
+      "state": "MA",
+      "type": "Land",
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm deed access, residential rights, wastewater, wetlands and usable envelope; route-specific time unknown.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 61 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 99000
+        }
+      ],
+      "sources": [
+        "https://www.redfin.com/MA/Sturbridge/146-Cedar-St-01566/home/16612392",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Sturbridge%2C%2BMA"
+      ],
+      "drive": 61
+    },
+    {
+      "id": "webster-36-lake",
+      "address": "36 Lake Parkway, Webster, MA",
+      "mls": "73532371",
+      "price": 50000,
+      "acres": 0.88,
+      "url": "https://www.landsearch.com/properties/36-lake-pkwy-webster-ma-01570/5324331",
+      "description": "Claimed approved lot with design for 1,600 sqft house; wetlands restrict envelope.",
+      "score": 7,
+      "state": "MA",
+      "type": "Land",
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm deed access, residential rights, wastewater, wetlands and usable envelope; route-specific time unknown.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 61 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 50000
+        }
+      ],
+      "sources": [
+        "https://www.movoto.com/webster-ma/36-lake-st-webster-ma-01570-300_73065318/",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Webster%2C%2BMA"
+      ],
+      "drive": 61
+    },
+    {
+      "id": "charlton-sandersdale",
+      "address": "0 Sandersdale Road, Charlton, MA",
+      "mls": "73523084",
+      "price": 79900,
+      "acres": 3.34,
+      "url": "https://www.trulia.com/home/address-not-disclosed-charlton-ma-01507-353517946",
+      "description": "MLS listing removed November 23, 2026 per Trulia listing history.",
+      "score": 8,
+      "state": "MA",
+      "type": "Land",
+      "status": "Withdrawn",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm deed access, residential rights, wastewater, wetlands and usable envelope; route-specific time unknown.",
+      "driveBasis": "Unverified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 79900
+        }
+      ]
+    },
+    {
+      "id": "charlton-lot3-smith",
+      "address": "Lot 3 Smith Road, Charlton, MA",
+      "mls": "73307070",
+      "price": 70000,
+      "acres": 16.2,
+      "url": "https://www.realtor.com/realestateandhomes-detail/Smith-Rd-Lot-3_Charlton_MA_01507_M92726-84426",
+      "description": "Sold Dec 22 2025 for $70,000; wooded, reported frontage 59 ft. Price is sale price.",
+      "score": 4,
+      "state": "MA",
+      "type": "Land",
+      "status": "Sold",
+      "classification": "Unresolved legal or zoning concerns",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm deed access, residential rights, wastewater, wetlands and usable envelope; route-specific time unknown.",
+      "driveBasis": "Unverified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 70000
+        }
+      ]
+    },
+    {
+      "id": "belchertown-south",
+      "address": "South Street, Belchertown, MA",
+      "mls": "73605072",
+      "price": 90000,
+      "acres": 1.84,
+      "url": "https://www.realtor.com/realestateandhomes-detail/South-St_Belchertown_MA_01007_M90228-84534",
+      "description": "Two adjacent wooded lots; one perc test claimed, residential feasibility and exact commute unknown.",
+      "score": 7,
+      "state": "MA",
+      "type": "Land",
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm deed access, residential rights, wastewater, wetlands and usable envelope; route-specific time unknown.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 88 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 90000
+        }
+      ],
+      "sources": [
+        "https://www.realtor.com/realestateandhomes-detail/South-St_Belchertown_MA_01007_M90228-84534",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/Belchertown%2C%2BMA"
+      ],
+      "drive": 88
+    },
+    {
+      "id": "west-brookfield-26-forest",
+      "address": "26 Forest Drive, West Brookfield, MA",
+      "mls": "73551616",
+      "price": 25000,
+      "acres": 0.72,
+      "url": "https://laerrealty.rewsllc.com/ma-real-estate/west-brookfield/26-forest-dr-mls-73551616",
+      "description": "Wooded parcel matching historical price and acreage; permits and access not verified.",
+      "score": 5,
+      "state": "MA",
+      "type": "Land",
+      "status": "Active",
+      "classification": "Unresolved legal or zoning concerns",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm deed access, residential rights, wastewater, wetlands and usable envelope; route-specific time unknown.",
+      "driveBasis": "Travelmath Boston-to-town typical driving time: 86 minutes. Town-level approximate estimate, not parcel-specific or live traffic.",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 25000
+        }
+      ],
+      "sources": [
+        "https://laerrealty.rewsllc.com/ma-real-estate/west-brookfield/26-forest-dr-mls-73551616",
+        "https://www.travelmath.com/driving-time/from/Boston%2C%2BMA/to/West%2BBrookfield%2C%2BMA"
+      ],
+      "drive": 86
+    },
+    {
+      "id": "hanson-724-whitman",
+      "address": "724 Whitman Street, Hanson, MA",
+      "mls": "",
+      "price": 75000,
+      "acres": 0.69,
+      "url": "https://www.homes.com/property/724-whitman-st-hanson-ma/v82wmjblb1vll/",
+      "description": "Sold Aug 21 2026; reported inspector letter and survey/perc. Possible historical benchmark, not confirmed as exact earlier Hanson listing.",
+      "score": 6,
+      "state": "MA",
+      "type": "Land",
+      "status": "Sold",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "questions": "Confirm deed access, residential rights, wastewater, wetlands and usable envelope; route-specific time unknown.",
+      "driveBasis": "Unverified",
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 75000
+        }
+      ]
+    },
+    {
+      "id": "middlefield-west-hill-25acre",
+      "address": "0 West Hill Road, Middlefield, MA (25-acre parcel)",
+      "state": "MA",
+      "type": "Land",
+      "mls": "",
+      "price": 160000,
+      "acres": 25,
+      "status": "Sold",
+      "classification": "Promising investigation candidate",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "url": "https://www.homes.com/property/0-w-hill-rd-middlefield-ma/z2mmsmcsxheth/",
+      "description": "Sold June 18, 2026 for $160,000; same road as prior discussion, exact historical parcel identity uncertain. Wooded former homestead with stone walls.",
+      "score": 5,
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 160000
+        }
+      ]
+    },
+    {
+      "id": "middlefield-west-hill-15acre",
+      "address": "0 West Hill Road, Middlefield, MA (15-acre parcel)",
+      "state": "MA",
+      "type": "Land",
+      "mls": "70242092",
+      "price": 45000,
+      "acres": 15,
+      "status": "Sold",
+      "classification": "Unresolved legal or zoning concerns",
+      "verification": "Seller claims",
+      "checked": "2026-12-01",
+      "url": "https://www.compass.com/homedetails/0-W-Hill-Rd-Hinsdale-MA-01235/1ZAA87_pid/",
+      "description": "Historical 15-acre listing marketed as Hinsdale but in Middlefield; last recorded sale Nov 10, 2005, $45,000. Not currently shown as active. Exact prior listing identity uncertain.",
+      "score": 3,
+      "discovered": "2026-12-02",
+      "history": [
+        {
+          "date": "2026-12-01",
+          "price": 45000
+        }
+      ]
+    },
+    {
+      "id": "middleborough-182-bedford",
+      "address": "182 Bedford St, Middleborough, MA",
+      "state": "MA",
+      "mls": "73602239",
+      "url": "https://seacoast-homes.com/properties/listing/MLSPIN/73602239/Middleboro/182-Bedford-St",
+      "price": 299900,
+      "type": "House",
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "acres": 3.38,
+      "sqft": 2128,
+      "drive": 48,
+      "driveBasis": "Travelmath Boston to Middleboro approximately 48 minutes, town-level, not parcel-specific or live traffic.",
+      "checked": "2026-12-03",
+      "description": "1947 three-bedroom fixer with a barn, on 3.38 acres; potential for workshop, storage or hobby space. Fresh IDX listing says Active, not verified with seller.",
+      "verification": "Seller claims; current IDX listing status",
+      "sources": [
+        "https://seacoast-homes.com/properties/listing/MLSPIN/73602239/Middleboro/182-Bedford-St",
+        "https://www.coldwellbankerhomes.com/ma/middleborough/182-bedford-st/pid_74769194/",
+        "https://www.travelmath.com/cities-on-the-way/from/Boston%2C%2BMA/to/Middleboro%2C%2BMA"
+      ],
+      "score": 8,
+      "questions": "Verify privacy and road noise, barn condition/dimensions/power, water source, septic and Title 5, zoning and workshop feasibility.",
+      "discovered": "2026-12-03",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 299900
+        }
+      ]
+    },
+    {
+      "id": "templeton-120-highland",
+      "address": "120 Highland Ave, Templeton, MA",
+      "state": "MA",
+      "mls": "73600556",
+      "url": "https://www.commonwealthstandard.com/property/120-highland-ave-templeton-73600556",
+      "price": 349900,
+      "type": "House",
+      "status": "Active",
+      "classification": "Promising investigation candidate",
+      "acres": 1.9,
+      "sqft": 999,
+      "drive": 82,
+      "driveBasis": "Rome2Rio Boston to Templeton approximate town-level drive 82 minutes, not exact address or live traffic.",
+      "checked": "2026-12-03",
+      "description": "Small three-bedroom home on 1.9 acres with advertised public water and sewer; higher price tier. Current IDX lists active, not confirmed with seller.",
+      "verification": "Seller claims; current IDX listing status",
+      "sources": [
+        "https://www.commonwealthstandard.com/property/120-highland-ave-templeton-73600556",
+        "https://www.homes.com/property/120-highland-ave-templeton-ma/52vhb20fc0qjp/",
+        "https://www.rome2rio.com/s/Massachusetts/Templeton-MA-USA"
+      ],
+      "score": 5,
+      "questions": "Verify usable yard, wooded privacy, accessory building rights and municipal sewer capacity; no existing workshop established.",
+      "discovered": "2026-12-03",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 349900
+        }
+      ]
+    },
+    {
+      "id": "templeton-70-hubbardston",
+      "address": "70 Hubbardston Rd, Templeton, MA",
+      "state": "MA",
+      "mls": "73601694",
+      "url": "https://www.raveis.com/prop/73601694/70-hubbardston-rd-templeton-ma-01468",
+      "price": 249900,
+      "type": "House",
+      "status": "Pending",
+      "classification": "Promising investigation candidate",
+      "acres": 2.2,
+      "sqft": 1344,
+      "drive": 82,
+      "driveBasis": "Rome2Rio Boston to Templeton town-level estimate, not exact parcel or live traffic.",
+      "checked": "2026-12-03",
+      "description": "Four-bedroom as-is fixer with attached two-car garage and walkout basement. Pending since November 22 per MLS status history.",
+      "verification": "Pending status confirmed by IDX; seller property claims",
+      "sources": [
+        "https://www.raveis.com/prop/73601694/70-hubbardston-rd-templeton-ma-01468",
+        "https://www.trulia.com/home/70-Hubbardston-Rd-Templeton-MA-01468-57657945",
+        "https://www.rome2rio.com/s/Massachusetts/Templeton-MA-USA"
+      ],
+      "score": 7,
+      "garage": true,
+      "questions": "Recheck if relisted; verify condition, utilities, zoning, garage dimensions and power.",
+      "discovered": "2026-12-03",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 249900
+        }
+      ]
+    },
+    {
+      "id": "athol-2487-new-sherborn",
+      "address": "2487 New Sherborn Rd, Athol, MA",
+      "state": "MA",
+      "mls": "73602408",
+      "url": "https://www.coldwellbankerhomes.com/ma/athol/2487-new-sherborn-rd/pid_74776779/",
+      "price": 229000,
+      "type": "House",
+      "status": "Unknown",
+      "classification": "Unresolved legal or zoning concerns",
+      "acres": 3.49,
+      "sqft": 1104,
+      "drive": 94,
+      "driveBasis": "Rome2Rio approximate Boston-to-Athol drive, 94 minutes town-level, not parcel-specific or live traffic.",
+      "checked": "2026-12-03",
+      "description": "Two-bedroom fixer with sheds/outbuildings, cash or rehab financing and unresolved septic replacement. Listing acreage 3.49; previous assessor check indicated 2.2 acres for house parcel. Confirm deed and all parcels. Active-looking feeds have conflicting status information.",
+      "verification": "Seller claims; availability unresolved, acreage not independently confirmed",
+      "sources": [
+        "https://www.coldwellbankerhomes.com/ma/athol/2487-new-sherborn-rd/pid_74776779/",
+        "https://www.tedwoodsellshomes.com/homes-for-sale/2487-New-Sherborn-Rd-Athol-MA-01331-442204428",
+        "https://www.rome2rio.com/s/Boston/Athol"
+      ],
+      "score": 6,
+      "questions": "Recheck current MLS status, verify parcel boundaries/acreage, septic replacement cost, structural condition and financing eligibility.",
+      "discovered": "2026-12-03",
+      "history": [
+        {
+          "date": "2026-12-03",
+          "price": 229000
+        }
+      ]
+    }
+  ]
+}
