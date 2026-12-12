@@ -25,7 +25,11 @@
       -webkit-text-size-adjust: 100%;
     }
     * { box-sizing: border-box; }
-    body { margin: 0; }
+    body {
+      margin: 0;
+      padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px)
+               env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+    }
     .shell { width: min(87%, 82rem); margin: clamp(2rem, 6.5vw, 6.25rem) auto; }
     .brand {
       display: flex; flex-wrap: wrap; align-items: center; gap: .8rem;
