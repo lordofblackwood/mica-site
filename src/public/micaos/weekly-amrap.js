@@ -1,4 +1,5 @@
-const key = 'micaos.weekly-amrap.v1';
+import { AMRAP_KEY as key, amrapSnapshot } from './weekly-amrap-history.mjs';
+import { cleanCode, syncAmrap } from './weekly-amrap-sync.mjs';
 const lifts = document.querySelector('#lifts');
 const setup = document.querySelector('#setup');
 const add = document.querySelector('#add');
@@ -82,7 +83,12 @@ function render() {
     const input = node('input', '');
     Object.assign(input, {name:'reps', type:'number', inputMode:'numeric', required:true, min:'0', max:'999', step:'1', value:current?.reps ?? ''});
     label.append(input);
-    form.append(label, node('button', current ? 'Update set' : 'Log set'));
+    const loadLabel = node('label', 'Weight lifted (' + lift.unit + ')');
+    const loadInput = node('input', '');
+    Object.assign(loadInput, {name:'weight', type:'number', inputMode:'decimal',
+      required:true, min:lift.progression === 'plates' ? '.01' : '0', max:'10000', step:'.01', value:weight / 100});
+    loadLabel.append(loadInput);
+    form.append(loadLabel, label, node('button', current ? 'Update set' : 'Log set'));
     card.append(form);
     if (last) {
       const history = node('details', '', 'history');
@@ -102,6 +108,7 @@ async function save(change) {
     localStorage.setItem(key, JSON.stringify(data));
     render();
     status.textContent = message;
+    requestSync();
   }
   try {
     if (navigator.locks) await navigator.locks.request(key, write);
@@ -136,9 +143,12 @@ add.addEventListener('submit', async event => {
 lifts.addEventListener('submit', async event => {
   event.preventDefault();
   const form = event.target;
-  const reps = Number(new FormData(form).get('reps'));
+  const fields = new FormData(form);
+  const reps = Number(fields.get('reps'));
+  const weight = Math.round(Number(fields.get('weight')) * 100);
   const now = new Date();
   const week = weekOf(now);
+  if (!Number.isInteger(reps) || reps < 0 || reps > 999 || !Number.isSafeInteger(weight) || weight < 0 || weight > 1000000) return;
   if (week !== form.dataset.week) {
     render();
     status.textContent = 'A new week has started. Check your weight before logging.';
@@ -147,8 +157,9 @@ lifts.addEventListener('submit', async event => {
   await save(data => {
     const lift = data.find(item => item.id === form.dataset.id);
     const last = lift.sets.at(-1);
-    if (last?.week === week) last.reps = reps;
-    else lift.sets.push({week, date:dateKey(now), weight:nextLoad(lift, last), reps});
+    if (lift.progression === 'plates' && weight <= 0) throw new Error('Enter a positive weight.');
+    if (last?.week === week) Object.assign(last, {reps, weight});
+    else lift.sets.push({week, date:dateKey(now), weight, reps});
     return lift.name + ' saved.';
   });
 });
@@ -157,6 +168,94 @@ function refresh() {
   try { render(); }
   catch { status.textContent = 'Could not read your workout log on this device.'; }
 }
+const pairKey = 'micaos.weekly-amrap.pairing.v1';
+const writerKey = 'micaos.weekly-amrap.writer.v1';
+const syncForm = document.querySelector('#powerlevel-sync');
+const disconnect = document.querySelector('#powerlevel-disconnect');
+const syncStatus = document.querySelector('#powerlevel-status');
+let running = false;
+let pending = false;
+let syncedSignature = '';
+
+async function requestSync() {
+  pending = true;
+  if (running) return;
+  running = true;
+  try {
+    while (pending) {
+      pending = false;
+      const code = localStorage.getItem(pairKey);
+      disconnect.hidden = !code;
+      syncForm.hidden = Boolean(code);
+      // The page styles its forms; a hidden form must stay out of layout.
+      syncForm.style.display = code ? 'none' : '';
+      if (!code) {
+        syncStatus.textContent = 'Not connected. Sets are saved on this device.';
+        continue;
+      }
+      const uploadLatest = async () => {
+        if (localStorage.getItem(pairKey) !== code) return;
+        let writer = localStorage.getItem(writerKey);
+        if (!writer) {
+          writer = crypto.randomUUID();
+          localStorage.setItem(writerKey, writer);
+        }
+        const snapshot = amrapSnapshot(read(), writer);
+        const signature = code + JSON.stringify(snapshot);
+        if (syncedSignature === signature) return;
+        syncStatus.textContent = 'Syncing to Powerlevel…';
+        const result = await syncAmrap(code, snapshot);
+        if (localStorage.getItem(pairKey) !== code) return;
+        if (result.synced) syncedSignature = signature;
+        syncStatus.textContent = result.synced
+          ? 'Synced to Powerlevel. Your original sets are still saved here.'
+          : 'Connection saved. Log an SBD set to start syncing.';
+      };
+      try {
+        if (navigator.locks) await navigator.locks.request('micaos-weekly-amrap-sync', uploadLatest);
+        else await uploadLatest();
+      } catch (error) {
+        if (localStorage.getItem(pairKey) === code)
+          syncStatus.textContent = navigator.onLine
+            ? `${error.message} Your local log is unchanged.`
+            : 'Offline. Your sets are saved here and will sync when you reopen online.';
+      }
+    }
+  } catch {
+    syncStatus.textContent = 'Could not access the connection on this device.';
+  } finally {
+    running = false;
+  }
+}
+
+syncForm.addEventListener('submit', event => {
+  event.preventDefault();
+  try {
+    localStorage.setItem(pairKey, cleanCode(new FormData(syncForm).get('code')));
+    syncedSignature = '';
+    syncForm.reset();
+    requestSync();
+  } catch (error) {
+    syncStatus.textContent = error.message;
+  }
+});
+disconnect.addEventListener('click', () => {
+  try {
+    localStorage.removeItem(pairKey);
+    syncedSignature = '';
+    requestSync();
+  } catch {
+    syncStatus.textContent = 'Could not remove the connection on this device.';
+  }
+});
+window.addEventListener('online', requestSync);
+window.addEventListener('storage', event => {
+  if (event.key === key || event.key === pairKey || event.key === null) requestSync();
+});
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden) requestSync();
+});
+requestSync();
 refresh();
 setup.open = !lifts.children.length;
 window.addEventListener('storage', event => { if (event.key === key || event.key === null) refresh(); });

@@ -47,6 +47,17 @@
       </form>
     </details>
     <p id="status" role="status"></p>
+    <section aria-labelledby="sync-heading">
+      <h2 id="sync-heading">Powerlevel sync</h2>
+      <p>Sync your squat, bench and deadlift sets to <a href="https://lordofblackwood.github.io/gamify-gym/">Powerlevel</a>.
+        Copy your existing code from Powerlevel’s Sync tab. Use the Weekly AMRAP installation where you already log sets.</p>
+      <form id="powerlevel-sync">
+        <label>Connection code<input name="code" type="password" placeholder="pl1_…" autocomplete="off" autocapitalize="none" spellcheck="false" required></label>
+        <button>Connect dashboard</button>
+      </form>
+      <button id="powerlevel-disconnect" type="button" hidden>Disconnect sync</button>
+      <p id="powerlevel-status" role="status">Not connected. Sets are saved on this device.</p>
+    </section>
   </main>
   <footer>Saved on this device. A new training week starts Monday.</footer>
   <script type="module" src="./weekly-amrap.js"></script>
