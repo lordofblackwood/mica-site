@@ -1,6 +1,9 @@
 import { AMRAP_KEY as key, amrapSnapshot } from './weekly-amrap-history.mjs';
 import { cleanCode, syncAmrap } from './weekly-amrap-sync.mjs';
 const lifts = document.querySelector('#lifts');
+const dateInput = document.querySelector('#workout-date');
+const returnToday = document.querySelector('#return-today');
+let selectedDate = null;
 const setup = document.querySelector('#setup');
 const add = document.querySelector('#add');
 const status = document.querySelector('#status');
@@ -59,17 +62,23 @@ function node(tag, text, className) {
 
 function render() {
   const data = read();
-  const week = weekOf(new Date());
+  const today = dateKey(new Date());
+  const day = selectedDate ?? today;
+  dateInput.max = today;
+  dateInput.value = day;
+  returnToday.hidden = selectedDate === null;
   lifts.replaceChildren();
+  if (!dateInput.validity.valid) return;
+  const week = weekOf(new Date(day + 'T12:00:00'));
   for (const lift of data) {
-    const last = lift.sets.at(-1);
-    const current = last?.week === week ? last : null;
+    const last = [...lift.sets].reverse().find(set => set.week < week);
+    const current = lift.sets.find(set => set.week === week);
     const weight = current?.weight ?? nextLoad(lift, last);
     const load = value => (value / 100) + ' ' + lift.unit;
     const card = node('section', '');
     card.append(node('h2', lift.name), node('p', load(weight), 'weight'));
     if (current) {
-      card.append(node('p', 'Logged ' + current.reps + ' reps this week. Next week: ' + load(nextLoad(lift, current)) + '.'));
+      card.append(node('p', 'Logged ' + current.reps + ' reps on ' + current.date + '. Following week: ' + load(nextLoad(lift, current)) + '.'));
     } else if (last) {
       card.append(node('p', 'Last set: ' + load(last.weight) + ' × ' + last.reps + ' on ' + last.date + '.'));
     }
@@ -79,6 +88,7 @@ function render() {
     const form = node('form', '');
     form.dataset.id = lift.id;
     form.dataset.week = week;
+    form.dataset.day = day;
     const label = node('label', 'Reps completed');
     const input = node('input', '');
     Object.assign(input, {name:'reps', type:'number', inputMode:'numeric', required:true, min:'0', max:'999', step:'1', value:current?.reps ?? ''});
@@ -90,7 +100,7 @@ function render() {
     loadLabel.append(loadInput);
     form.append(loadLabel, label, node('button', current ? 'Update set' : 'Log set'));
     card.append(form);
-    if (last) {
+    if (lift.sets.length) {
       const history = node('details', '', 'history');
       const list = node('ul', '');
       for (const set of [...lift.sets].reverse()) list.append(node('li', set.date + ' · ' + load(set.weight) + ' × ' + set.reps));
@@ -146,22 +156,38 @@ lifts.addEventListener('submit', async event => {
   const fields = new FormData(form);
   const reps = Number(fields.get('reps'));
   const weight = Math.round(Number(fields.get('weight')) * 100);
-  const now = new Date();
-  const week = weekOf(now);
+  const day = selectedDate ?? dateKey(new Date());
+  const week = form.dataset.week;
   if (!Number.isInteger(reps) || reps < 0 || reps > 999 || !Number.isSafeInteger(weight) || weight < 0 || weight > 1000000) return;
-  if (week !== form.dataset.week) {
+  if (!dateInput.validity.valid || day !== form.dataset.day || day > dateKey(new Date())) {
     render();
-    status.textContent = 'A new week has started. Check your weight before logging.';
+    status.textContent = 'Check your workout date and weight before logging.';
     return;
   }
   await save(data => {
     const lift = data.find(item => item.id === form.dataset.id);
-    const last = lift.sets.at(-1);
+    const existing = lift.sets.find(set => set.week === week);
     if (lift.progression === 'plates' && weight <= 0) throw new Error('Enter a positive weight.');
-    if (last?.week === week) Object.assign(last, {reps, weight});
-    else lift.sets.push({week, date:dateKey(now), weight, reps});
+    if (existing) Object.assign(existing, {reps, weight});
+    else {
+      lift.sets.push({week, date:day, weight, reps});
+      lift.sets.sort((a, b) => a.week.localeCompare(b.week));
+    }
     return lift.name + ' saved.';
   });
+});
+
+dateInput.addEventListener('change', () => {
+  selectedDate = dateInput.value === dateKey(new Date()) ? null : dateInput.value;
+  status.textContent = '';
+  refresh();
+  dateInput.reportValidity();
+});
+returnToday.addEventListener('click', () => {
+  selectedDate = null;
+  status.textContent = '';
+  refresh();
+  dateInput.focus();
 });
 
 function refresh() {

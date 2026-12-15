@@ -35,6 +35,10 @@
   <h1>Weekly AMRAP</h1>
   <p>Log one weekly set each for squat, bench press, and deadlift. At 12 clean reps or more, move up one plate milestone next week. At 11 or fewer, repeat the weight.</p>
   <main>
+    <label for="workout-date">Workout date</label>
+    <input id="workout-date" type="date" min="1000-01-06" required aria-describedby="date-help">
+    <p id="date-help">Choose the day you trained to add a missed set. Each lift has one set per Monday–Sunday week.</p>
+    <button id="return-today" type="button" hidden>Return to today</button>
     <div id="lifts"></div>
     <details id="setup">
       <summary>Add an accessory exercise</summary>
