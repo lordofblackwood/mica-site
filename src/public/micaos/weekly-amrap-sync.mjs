@@ -83,8 +83,43 @@ export async function decryptSnapshot(code, envelope, source) {
   }
 }
 
-// Compare-and-swap under a source key unique to Weekly AMRAP.
-export async function syncAmrap(code, snapshot, { endpoint = SYNC_ENDPOINT, fetcher = fetch } = {}) {
+// Powerlevel has one slot per lift and training week. Only overwrite a
+// different value when editing a known version or resolving that exact pair.
+const value = e => JSON.stringify([e.date, e.weight, e.reps]);
+export function mergeSets(snapshot, remote, previous, choices) {
+  const events = new Map(remote.events.map(e => [e.id, e]));
+  const conflicts = [];
+  const baseline = {};
+  let changed = false;
+  for (const local of snapshot.events) {
+    const { id } = local;
+    const saved = events.get(id);
+    const here = value(local);
+    if (!saved) {
+      events.set(id, local);
+      changed = true;
+    } else if (value(saved) !== here) {
+      const there = value(saved);
+      const pair = JSON.stringify([here, there]);
+      const choice = choices.get(id);
+      const decision = choice?.pair === pair ? choice.use : null;
+      if (decision === "local" ||
+          (previous[id]?.remote === there && previous[id].local !== here)) {
+        events.set(id, local);
+        changed = true;
+      } else if (decision !== "remote" &&
+                 !(previous[id]?.remote === there && previous[id].local === here)) {
+        conflicts.push({ local, saved, pair });
+        continue;
+      }
+    }
+    baseline[id] = { local: here, remote: value(events.get(id)) };
+  }
+  const merged = { ...snapshot, events: [...events.values()].sort((a,b) => a.id.localeCompare(b.id)) };
+  return { merged, changed, conflicts, baseline };
+}
+
+export async function syncAmrap(code, snapshot, { endpoint = SYNC_ENDPOINT, fetcher = fetch, previous = {}, choices = new Map() } = {}) {
   validateSnapshot(snapshot, "amrap");
   if (!snapshot.writer) throw new Error("This installation has no sync identity.");
   const path = endpoint + "/api/history/amrap";
@@ -95,27 +130,28 @@ export async function syncAmrap(code, snapshot, { endpoint = SYNC_ENDPOINT, fetc
   for (let attempt = 0; attempt < 3; attempt++) {
     const incoming = await request({ headers: auth });
     const precondition = {};
+    let remote = { events: [] };
     if (incoming.status === 404 && (await incoming.json()).error === "Not connected") {
       if (!snapshot.events.length) return { synced: false };
       precondition["If-None-Match"] = "*";
     } else if (incoming.ok) {
       const body = await incoming.json();
-      const remote = await decryptSnapshot(code, body, "amrap");
-      if (remote.writer !== snapshot.writer)
-        throw new Error("This code already has a Weekly AMRAP tracker. Sync from the installation that owns that log.");
-      if (JSON.stringify(remote.events) === JSON.stringify(snapshot.events))
-        return { synced: true };
+      remote = await decryptSnapshot(code, body, "amrap");
       if (!/^"[^"\\]+"$/.test(body.snapshotEtag ?? ""))
         throw new Error("The relay did not provide a safe history version.");
       precondition["If-Match"] = body.snapshotEtag;
     } else {
       throw new Error("Could not reach Powerlevel sync. Your sets are saved here.");
     }
+    const { merged, changed, conflicts, baseline } = mergeSets(snapshot, remote, previous, choices);
+    // Upload unrelated sets even when a week still needs review.
+    const outcome = { synced: !conflicts.length, baseline, conflicts };
+    if (!changed) return outcome;
     const result = await request({
-      method: "PUT", body: JSON.stringify(await encryptSnapshot(code, snapshot)),
+      method: "PUT", body: JSON.stringify(await encryptSnapshot(code, merged)),
       headers: { ...auth, "Content-Type": "application/json", ...precondition },
     });
-    if (result.ok) return { synced: true };
+    if (result.ok) return outcome;
     if (result.status !== 412)
       throw new Error("Could not sync to Powerlevel. Your sets are saved here.");
   }

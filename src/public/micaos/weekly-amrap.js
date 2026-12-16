@@ -201,7 +201,28 @@ const disconnect = document.querySelector('#powerlevel-disconnect');
 const syncStatus = document.querySelector('#powerlevel-status');
 let running = false;
 let pending = false;
-let syncedSignature = '';
+const baselineKey = 'micaos.weekly-amrap.synced.v1';
+const review = document.createElement('div');
+syncStatus.after(review);
+const choices = new Map();
+let activeCode;
+
+function showConflicts(conflicts) {
+  review.replaceChildren();
+  for (const {local, saved, pair} of conflicts) {
+    review.append(node('p', local.name + ' · Week of ' + local.id.split(':').pop()));
+    for (const [use, label, set] of [['local', 'This device', local], ['remote', 'Powerlevel', saved]]) {
+      const button = node('button', label + ' · ' + set.date + ' · ' + set.weight + ' lb × ' + set.reps);
+      button.type = 'button';
+      button.style.margin = '0 .5rem .5rem 0';
+      button.onclick = () => {
+        choices.set(local.id, {pair, use});
+        requestSync();
+      };
+      review.append(button);
+    }
+  }
+}
 
 async function requestSync() {
   pending = true;
@@ -211,6 +232,11 @@ async function requestSync() {
     while (pending) {
       pending = false;
       const code = localStorage.getItem(pairKey);
+      if (activeCode !== code) {
+        activeCode = code;
+        choices.clear();
+      }
+      review.replaceChildren();
       disconnect.hidden = !code;
       syncForm.hidden = Boolean(code);
       // The page styles its forms; a hidden form must stay out of layout.
@@ -227,14 +253,22 @@ async function requestSync() {
           localStorage.setItem(writerKey, writer);
         }
         const snapshot = amrapSnapshot(read(), writer);
-        const signature = code + JSON.stringify(snapshot);
-        if (syncedSignature === signature) return;
+        const connection = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('amrap-baseline:' + code));
+        const fingerprint = btoa(String.fromCharCode(...new Uint8Array(connection)));
+        const saved = JSON.parse(localStorage.getItem(baselineKey) || 'null');
+        const previous = saved?.fingerprint === fingerprint ? saved.baseline : {};
         syncStatus.textContent = 'Syncing to Powerlevel…';
-        const result = await syncAmrap(code, snapshot);
+        const result = await syncAmrap(code, snapshot, { previous, choices });
         if (localStorage.getItem(pairKey) !== code) return;
-        if (result.synced) syncedSignature = signature;
+        choices.clear();
+        if (result.baseline) localStorage.setItem(baselineKey, JSON.stringify({fingerprint, baseline: result.baseline}));
+        if (result.conflicts?.length) {
+          syncStatus.textContent = 'Choose which set to keep in Powerlevel for each week below. Your device log stays unchanged.';
+          showConflicts(result.conflicts);
+          return;
+        }
         syncStatus.textContent = result.synced
-          ? 'Synced to Powerlevel. Your original sets are still saved here.'
+          ? 'Powerlevel sync complete. Your local log is unchanged.'
           : 'Connection saved. Log an SBD set to start syncing.';
       };
       try {
@@ -258,7 +292,7 @@ syncForm.addEventListener('submit', event => {
   event.preventDefault();
   try {
     localStorage.setItem(pairKey, cleanCode(new FormData(syncForm).get('code')));
-    syncedSignature = '';
+    localStorage.removeItem(baselineKey);
     syncForm.reset();
     requestSync();
   } catch (error) {
@@ -268,7 +302,7 @@ syncForm.addEventListener('submit', event => {
 disconnect.addEventListener('click', () => {
   try {
     localStorage.removeItem(pairKey);
-    syncedSignature = '';
+    localStorage.removeItem(baselineKey);
     requestSync();
   } catch {
     syncStatus.textContent = 'Could not remove the connection on this device.';
