@@ -34,9 +34,13 @@ function weekOf(date) {
   return dateKey(monday);
 }
 
+function repTarget(lift) {
+  return lift.id === 'sbd-squat' || lift.id === 'sbd-deadlift' ? 8 : 12;
+}
+
 function nextLoad(lift, set) {
   if (!set) return lift.start;
-  if (set.reps < 12) return set.weight;
+  if (set.reps < repTarget(lift)) return set.weight;
   return lift.progression === 'plates' ? nextPlateWeight(set.weight) : set.weight + lift.increment;
 }
 
@@ -83,7 +87,7 @@ function render() {
       card.append(node('p', 'Last set: ' + load(last.weight) + ' × ' + last.reps + ' on ' + last.date + '.'));
     }
     if (!current && lift.progression === 'plates') {
-      card.append(node('p', '12+ reps moves you to ' + load(nextPlateWeight(weight)) + ' next week.'));
+      card.append(node('p', 'Hit ' + repTarget(lift) + '+ reps to move up to ' + load(nextPlateWeight(weight)) + ' next week.'));
     }
     const form = node('form', '');
     form.dataset.id = lift.id;
