@@ -86,9 +86,6 @@ function render() {
     } else if (last) {
       card.append(node('p', 'Last set: ' + load(last.weight) + ' × ' + last.reps + ' on ' + last.date + '.'));
     }
-    if (!current && lift.progression === 'plates') {
-      card.append(node('p', 'Hit ' + repTarget(lift) + '+ reps to move up to ' + load(nextPlateWeight(weight)) + ' next week.'));
-    }
     const form = node('form', '');
     form.dataset.id = lift.id;
     form.dataset.week = week;
@@ -103,7 +100,29 @@ function render() {
       required:true, min:lift.progression === 'plates' ? '.01' : '0', max:'10000', step:'.01', value:weight / 100});
     loadLabel.append(loadInput);
     form.append(loadLabel, label, node('button', current ? 'Update set' : 'Log set'));
-    card.append(form);
+    const comparison = node('p', '');
+    comparison.setAttribute('role', 'status');
+    const progression = node('p', '');
+    function updateLoadContext() {
+      const entered = Math.round(loadInput.valueAsNumber * 100);
+      const valid = loadInput.validity.valid && Number.isSafeInteger(entered);
+      let best;
+      if (valid) {
+        for (const set of lift.sets) {
+          if (set.week >= week || set.weight !== entered) continue;
+          if (!best || set.reps > best.reps || (set.reps === best.reps && set.date > best.date)) best = set;
+        }
+      }
+      comparison.hidden = !valid || !last;
+      comparison.textContent = comparison.hidden ? '' : best
+        ? 'Previous best at ' + load(entered) + ': ' + best.reps + (best.reps === 1 ? ' rep' : ' reps') + ' on ' + best.date + '.'
+        : 'No earlier sets at ' + load(entered) + '.';
+      progression.hidden = !valid || Boolean(current) || lift.progression !== 'plates';
+      progression.textContent = progression.hidden ? '' : 'Hit ' + repTarget(lift) + '+ reps at ' + load(entered) + ' to move up to ' + load(nextPlateWeight(entered)) + ' next week.';
+    }
+    loadInput.addEventListener('input', updateLoadContext);
+    updateLoadContext();
+    card.append(progression, form, comparison);
     if (lift.sets.length) {
       const history = node('details', '', 'history');
       const list = node('ul', '');
